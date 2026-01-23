@@ -1,0 +1,37 @@
+{
+  "intents": {
+    "i_7de4b622-bdb8-4911-b8a8-e0b26ba8bea4": {
+      "intent": {
+        "sku": "seat",
+        "region": "SG",
+        "priceLimit": "0.90",
+        "intentId": "i_7de4b622-bdb8-4911-b8a8-e0b26ba8bea4",
+        "createdAt": 1767976179779
+      },
+      "status": "CONFIRMED",
+      "createdAt": 1767976179779
+    },
+    "i_5eb775c7-9859-4751-b17c-319f9c1c209e": {
+      "intent": {
+        "sku": "seat",
+        "region": "SG",
+        "priceLimit": "0.90",
+        "intentId": "i_5eb775c7-9859-4751-b17c-319f9c1c209e",
+        "createdAt": 1767977023361
+      },
+      "status": "ACTIVE",
+      "createdAt": 1767977023361
+    },
+    "i_baa6867c-de64-44ea-b5f0-0e5707cdbd88": {
+      "intent": {
+        "sku": "seat",
+        "region": "SG",
+        "priceLimit": "0.90",
+        "intentId": "i_baa6867c-de64-44ea-b5f0-0e5707cdbd88",
+        "createdAt": 1767977371965
+      },
+      "status": "ACTIVE",
+      "createdAt": 1767977371965
+    }
+  }
+}
