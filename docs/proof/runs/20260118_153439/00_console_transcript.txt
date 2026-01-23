@@ -1,0 +1,81 @@
+=== JoyKeep One-Click Acceptance + Proof Pack ===
+NODE_BIN = D:\node.exe
+ROOT = D:\joykeep\lablab
+BASE = http://127.0.0.1:3000
+DATA_DIR = D:\joykeep\lablab\data
+LOG = D:\joykeep\lablab\data\logs\server.log
+PROOF_RUN_DIR = D:\joykeep\lablab\docs\proof\runs\20260118_153439
+
+[A] start server...
+✅ server ready
+
+[B] run test_02_activate_and_first_slice.js ...
+BASE_URL = http://127.0.0.1:3000
+[OK] intentId = i_8baa4f3c-df35-4f25-a304-d2aeb3f3b578
+[OK] activated. bundle.status = ACTIVE
+[poll 0] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 1] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 2] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 3] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 4] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 5] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 6] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 7] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 8] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 9] traces=5 activated=true open=false probe=false payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED
+[poll 10] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 11] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 12] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 13] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 14] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 15] traces=9 activated=true open=true probe=true payout=false
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH
+[poll 16] traces=11 activated=true open=true probe=true payout=true
+  last: DISCOVERY_CANDIDATES, DECISION_PICK, DISCOVERY, POE_VERIFIED, INTENT_ACTIVATED, SLICE_OPEN, PROBE_RESULT, X402_PAID, GAS_WATCH, SLICE_PAYOUT, SLICE_PAYOUT
+✅ TEST_02 PASSED
+✅ TEST_02 PASS
+
+[C] run test_06_real_payout_txhash.js ...
+=== test_06_real_payout_txhash ===
+BASE = http://127.0.0.1:3000
+TREASURY_MODE = CIRCLE
+DEMO_MODE = 1
+DEMO_FAST_START = 0
+DEMO_SELLER_ADDRESS = (set)
+intentId = i_ecbde183-2515-4e6c-a711-bdcec0acee9e
+activated. polling bundle for SLICE_PAYOUT...
+
+✅ SLICE_PAYOUT found
+txHash = 0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2
+ArcScan = https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2
+
+PASS
+✅ TEST_06 PASS
+   intentId = i_ecbde183-2515-4e6c-a711-bdcec0acee9e
+   txHash = 0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2
+   ArcScan = https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2
+
+[D] Proof: restart should NOT double pay (idempotency + persistence) ...
+   before restart: payouts=2, txHashes=1
+   restarting server (kill -> start) ...
+   ✅ server back
+   after restart poll#0: payouts=2, txHashes=1
+   after restart poll#1: payouts=2, txHashes=1
+   after restart poll#2: payouts=2, txHashes=1
+   after restart poll#3: payouts=2, txHashes=1
+✅ RESTART PROOF PASS: no extra SLICE_PAYOUT, no new txHash after restart

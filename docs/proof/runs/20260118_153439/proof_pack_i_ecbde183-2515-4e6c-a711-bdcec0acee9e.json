@@ -1,0 +1,22 @@
+{
+  "project": "JoyKeep",
+  "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+  "txHash": "0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+  "arcscan": "https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+  "generatedAt": "2026-01-18T07:35:26.688Z",
+  "checks": {
+    "test02": true,
+    "test06": true,
+    "restartNoDoublePay": true
+  },
+  "counts": {
+    "payouts": 2,
+    "uniqueTxHashes": 1
+  },
+  "files": {
+    "transcript": "00_console_transcript.txt",
+    "bundleBefore": "01_bundle_before_i_ecbde183-2515-4e6c-a711-bdcec0acee9e.json",
+    "bundleAfterRestart": "02_bundle_after_restart_i_ecbde183-2515-4e6c-a711-bdcec0acee9e.json",
+    "keyTraces": "03_key_traces_i_ecbde183-2515-4e6c-a711-bdcec0acee9e.json"
+  }
+}

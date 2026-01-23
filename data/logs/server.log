@@ -1,0 +1,48 @@
+💾 [trace-store] loaded intents=2 traces=83 from server/data
+💾 [treasury] loaded idem rows=30 from D:\joykeep\lablab\server\data\treasury_idem.jsonl
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+CIRCLE_API_KEY prefix = TEST_API_KEY:e9f
+💾 [trace-store] loaded intents=2 traces=83 from D:\joykeep\lablab\server\data
+
+🚀 Joy Agent API running on http://localhost:3000
+✅ Health check: http://localhost:3000/health
+🖥️  Frontend static: http://localhost:3000/test.html (put test.html in /frontend)
+
+🌊 [Streamer] Stream STARTED for i_bc7b1a5c-e467-41a8-a1ca-597fd158a9fe
+⚠️  [Streamer] probeOnce not found. Running streamer in DEMO fallback mode (assume ACTIVE).
+🌊 [Streamer] Stream STARTED for i_f04d9f12-8155-479e-b0c6-6b6c42b4c4b5
+💾 [trace-store] loaded intents=4 traces=108 from server/data
+💾 [treasury] loaded idem rows=34 from D:\joykeep\lablab\server\data\treasury_idem.jsonl
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+CIRCLE_API_KEY prefix = TEST_API_KEY:e9f
+💾 [trace-store] loaded intents=4 traces=108 from D:\joykeep\lablab\server\data
+
+🚀 Joy Agent API running on http://localhost:3000
+✅ Health check: http://localhost:3000/health
+🖥️  Frontend static: http://localhost:3000/test.html (put test.html in /frontend)
+
+⚠️  [Streamer] probeOnce not found. Running streamer in DEMO fallback mode (assume ACTIVE).
+💾 [trace-store] loaded intents=4 traces=108 from server/data
+💾 [treasury] loaded idem rows=34 from D:\joykeep\lablab\server\data\treasury_idem.jsonl
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+CIRCLE_API_KEY prefix = TEST_API_KEY:e9f
+💾 [trace-store] loaded intents=4 traces=108 from D:\joykeep\lablab\server\data
+
+🚀 Joy Agent API running on http://localhost:3000
+✅ Health check: http://localhost:3000/health
+🖥️  Frontend static: http://localhost:3000/test.html (put test.html in /frontend)
+
+🌊 [Streamer] Stream STARTED for i_8baa4f3c-df35-4f25-a304-d2aeb3f3b578
+⚠️  [Streamer] probeOnce not found. Running streamer in DEMO fallback mode (assume ACTIVE).
+🌊 [Streamer] Stream STARTED for i_ecbde183-2515-4e6c-a711-bdcec0acee9e
+💾 [trace-store] loaded intents=6 traces=136 from server/data
+💾 [treasury] loaded idem rows=42 from D:\joykeep\lablab\server\data\treasury_idem.jsonl
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+CIRCLE_API_KEY prefix = TEST_API_KEY:e9f
+💾 [trace-store] loaded intents=6 traces=136 from D:\joykeep\lablab\server\data
+
+🚀 Joy Agent API running on http://localhost:3000
+✅ Health check: http://localhost:3000/health
+🖥️  Frontend static: http://localhost:3000/test.html (put test.html in /frontend)
+
+⚠️  [Streamer] probeOnce not found. Running streamer in DEMO fallback mode (assume ACTIVE).

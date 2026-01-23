@@ -1,0 +1,408 @@
+{
+  "ok": true,
+  "bundle": {
+    "intent": {
+      "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+      "sku": "seat",
+      "region": "SG",
+      "priceLimit": "0.30",
+      "createdAt": 1768721700342,
+      "status": "ACTIVE",
+      "id": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+      "budget": "0.30",
+      "durationDays": 30,
+      "contractDays": 30,
+      "totalRentUSDC": "9.00",
+      "targetId": "target_seat_01",
+      "price": "9.00",
+      "sellerAddress": "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+      "startAtMs": 1768721700357,
+      "slicePlan": [
+        {
+          "days": 3,
+          "kind": "FIRST_3D"
+        },
+        {
+          "days": 4,
+          "kind": "EARLY_4D",
+          "midIndex": 0
+        },
+        {
+          "days": 4,
+          "kind": "MID_4D",
+          "midIndex": 1
+        },
+        {
+          "days": 4,
+          "kind": "MID_4D",
+          "midIndex": 2
+        },
+        {
+          "days": 4,
+          "kind": "MID_4D",
+          "midIndex": 3
+        },
+        {
+          "days": 4,
+          "kind": "MID_4D",
+          "midIndex": 4
+        },
+        {
+          "days": 4,
+          "kind": "LATE_4D",
+          "midIndex": 5
+        },
+        {
+          "days": 3,
+          "kind": "LAST_3D"
+        }
+      ],
+      "sliceIndex": 1,
+      "carryFeesUSDC": "0.000000",
+      "delayDebt": false,
+      "carryRentUSDC": "0.000000",
+      "cooldownLeft": 0,
+      "firstProbeFeeUSDC": "0.020000",
+      "nextDueAtMs": 1768721735357
+    },
+    "status": "ACTIVE",
+    "traces": [
+      {
+        "traceId": "t_5565d86e-7621-4278-9847-805960aa4f4b",
+        "ts": 1768721700342,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "input": {
+            "sku": "seat",
+            "region": "SG",
+            "durationDays": 30,
+            "budgetUSDC": 0.3,
+            "topK": 3,
+            "strictBudget": true
+          },
+          "topK": 3,
+          "filteredOut": [
+            {
+              "seatId": "seat_US_01",
+              "reason": "REGION_MISMATCH"
+            }
+          ],
+          "candidates": [],
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "DISCOVERY_CANDIDATES",
+        "amount": "0.00",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_30081cc5-ff16-4445-b869-12814868192b",
+        "ts": 1768721700342,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "fallbackUsed": false,
+          "picked": {
+            "targetId": "target_seat_01",
+            "seatId": "seat_01",
+            "sku": "seat",
+            "supplier": "AWS_Reseller",
+            "region": "SG",
+            "price": "9.00",
+            "tradeCount": 42,
+            "debug": {
+              "strictBudget": false,
+              "filteredOut": [
+                {
+                  "seatId": "seat_US_01",
+                  "reason": "REGION_MISMATCH"
+                }
+              ]
+            }
+          },
+          "validator": {
+            "ok": true,
+            "issues": []
+          },
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "DECISION_PICK",
+        "amount": "0.00",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_6544c7a6-6153-4736-9027-6db9c94c2c18",
+        "ts": 1768721700343,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "quote": {
+            "targetId": "target_seat_01",
+            "seatId": "seat_01",
+            "sku": "seat",
+            "supplier": "AWS_Reseller",
+            "region": "SG",
+            "price": "9.00",
+            "tradeCount": 42,
+            "debug": {
+              "strictBudget": false,
+              "filteredOut": [
+                {
+                  "seatId": "seat_US_01",
+                  "reason": "REGION_MISMATCH"
+                }
+              ]
+            }
+          },
+          "natural_text": "demo create intent",
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "DISCOVERY",
+        "amount": "0.00",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_82693f13-4998-4215-8b16-7b9a5bec150a",
+        "ts": 1768721700357,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "reason": "DEMO_FORCE_ACTIVE",
+          "demo": true,
+          "agentNoFunds": true,
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "POE_VERIFIED",
+        "amount": "0.00",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_4c3d65b9-8e5a-42ed-8078-1e5603c81c46",
+        "ts": 1768721700358,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sellerAddress": "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+          "contractDays": 30,
+          "totalRentUSDC": "9.00",
+          "startAtMs": 1768721700357,
+          "demo": true,
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "INTENT_ACTIVATED",
+        "amount": "0.00",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_332a285e-933f-44bb-b14b-2a147c85cebf",
+        "ts": 1768721712517,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sliceIndex": 0,
+          "sliceDays": 3,
+          "kind": "FIRST_3D",
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "SLICE_OPEN",
+        "amount": "0.900000",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_bebaa3a0-7f38-49f9-aa0f-fdff1c8c58a9",
+        "ts": 1768721712517,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sliceIndex": 0,
+          "sliceDays": 3,
+          "probeOk": true,
+          "ok": true,
+          "source": "ENV_DEMO",
+          "statusText": "ACTIVE",
+          "delayDebt": false,
+          "firstProbeFee": "0.020000",
+          "cap": "0.026000",
+          "anchorFee": "0.001000",
+          "spikeTh": "0.027300",
+          "estFee": "0.021000",
+          "capIgnored": false,
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "PROBE_RESULT",
+        "amount": "0.020000",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_3ef5ac0e-827a-4a4a-8ddd-bd5daa725833",
+        "ts": 1768721712517,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sliceIndex": 0,
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "demo": true,
+          "bucket": "API_WALLET",
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "X402_PAID",
+        "amount": "0.020000",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_e0e1d343-a1ac-489a-8bd6-7c4dd8611ca3",
+        "ts": 1768721712518,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sliceIndex": 0,
+          "baseline": "FIXED",
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "txHash": "",
+          "explorerUrl": ""
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "GAS_WATCH",
+        "amount": "0.001000",
+        "audit": null,
+        "proof": null
+      },
+      {
+        "traceId": "t_5ccee135-d0f4-41f2-92e2-a7e3c178e3b4",
+        "ts": 1768721720266,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "",
+        "meta": {
+          "sliceIndex": 0,
+          "sliceDays": 3,
+          "kind": "FIRST_3D",
+          "grossThis": "0.900000",
+          "carryRentBefore": "0.000000",
+          "grossCombined": "0.900000",
+          "probeFee": "0.020000",
+          "gasFee": "0.001000",
+          "carryFeesBefore": "0.000000",
+          "carryFeesAfter": "0.000000",
+          "feesTotal": "0.021000",
+          "to": "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+          "txHash": "",
+          "explorerUrl": "",
+          "state": "INITIATED",
+          "delayDebt": false,
+          "forcedExec": false,
+          "cooldownLeftBefore": 0,
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "proof": {
+            "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+            "sliceIndex": 0,
+            "grossCombined": "0.900000",
+            "feesTotal": "0.021000",
+            "net": "0.879000",
+            "txHash": "",
+            "explorerUrl": ""
+          }
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "SLICE_PAYOUT",
+        "amount": "0.879000",
+        "audit": null,
+        "proof": {
+          "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+          "sliceIndex": 0,
+          "grossCombined": "0.900000",
+          "feesTotal": "0.021000",
+          "net": "0.879000",
+          "txHash": "",
+          "explorerUrl": ""
+        }
+      },
+      {
+        "traceId": "t_a28d609e-174e-46e2-a8d8-9ab58bd9ce2e",
+        "ts": 1768721721538,
+        "status": "TRACE_CONFIRMED",
+        "txHash": "0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+        "meta": {
+          "sliceIndex": 0,
+          "sliceDays": 3,
+          "kind": "FIRST_3D",
+          "grossThis": "0.900000",
+          "carryRentBefore": "0.000000",
+          "grossCombined": "0.900000",
+          "probeFee": "0.020000",
+          "gasFee": "0.001000",
+          "carryFeesBefore": "0.000000",
+          "carryFeesAfter": "0.000000",
+          "feesTotal": "0.021000",
+          "to": "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+          "txHash": "0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+          "explorerUrl": "https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+          "state": "SENT",
+          "delayDebt": false,
+          "forcedExec": false,
+          "cooldownLeftBefore": 0,
+          "idempotencyKey": "slice:i_ecbde183-2515-4e6c-a711-bdcec0acee9e:0",
+          "blockchain": "ARC-TESTNET",
+          "proof": {
+            "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+            "sliceIndex": 0,
+            "grossCombined": "0.900000",
+            "feesTotal": "0.021000",
+            "net": "0.879000",
+            "txHash": "0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+            "explorerUrl": "https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2"
+          }
+        },
+        "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+        "targetId": "target_seat_01",
+        "type": "SLICE_PAYOUT",
+        "amount": "0.879000",
+        "audit": null,
+        "proof": {
+          "intentId": "i_ecbde183-2515-4e6c-a711-bdcec0acee9e",
+          "sliceIndex": 0,
+          "grossCombined": "0.900000",
+          "feesTotal": "0.021000",
+          "net": "0.879000",
+          "txHash": "0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2",
+          "explorerUrl": "https://testnet.arcscan.app/tx/0xbe16dbceb2fbc32b6dc4ec78f0ee857242592206297ec6210d0a658319507df2"
+        }
+      }
+    ]
+  }
+}
