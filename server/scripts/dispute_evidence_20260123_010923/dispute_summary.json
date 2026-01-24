@@ -1,0 +1,36 @@
+﻿{
+    "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+    "result":  "PASS",
+    "reason":  "Observed dispute pause + refund receipt trace (scheme A).",
+    "usedEndpoints":  {
+                          "open":  "/api/dispute/open",
+                          "refund":  "/api/dispute/close"
+                      },
+    "checks":  [
+                   {
+                       "check":  "open.endpoint",
+                       "ok":  true,
+                       "note":  "used=/api/dispute/open"
+                   },
+                   {
+                       "check":  "verify.status.PAUSED_DISPUTE",
+                       "ok":  true,
+                       "note":  "status=PAUSED_DISPUTE"
+                   },
+                   {
+                       "check":  "verify.pause.trace",
+                       "ok":  true,
+                       "note":  "PAUSE_SETTLEMENT or DISPUTE_OPENED=True"
+                   },
+                   {
+                       "check":  "refund.endpoint",
+                       "ok":  true,
+                       "note":  "used=/api/dispute/close"
+                   },
+                   {
+                       "check":  "verify.trace.REFUND_REMAINING",
+                       "ok":  true,
+                       "note":  "REFUND_REMAINING=True"
+                   }
+               ]
+}

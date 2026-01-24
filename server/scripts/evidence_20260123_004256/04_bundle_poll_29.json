@@ -1,0 +1,255 @@
+﻿{
+    "ok":  true,
+    "bundle":  {
+                   "intent":  {
+                                  "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                  "sku":  "seat-demo",
+                                  "region":  "sg",
+                                  "priceLimit":  "0.30",
+                                  "createdAt":  1769100176372,
+                                  "status":  "ACTIVE",
+                                  "id":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                  "budget":  "0.30",
+                                  "durationDays":  30,
+                                  "contractDays":  30,
+                                  "totalRentUSDC":  "0.30",
+                                  "targetId":  "target_demo_sg_1769100176372",
+                                  "price":  "0.30",
+                                  "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                  "startAtMs":  1769100176378,
+                                  "slicePlan":  [
+                                                    {
+                                                        "days":  3,
+                                                        "kind":  "FIRST_3D"
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "EARLY_4D",
+                                                        "midIndex":  0
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  1
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  2
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  3
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  4
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "LATE_4D",
+                                                        "midIndex":  5
+                                                    },
+                                                    {
+                                                        "days":  3,
+                                                        "kind":  "LAST_3D"
+                                                    }
+                                                ],
+                                  "sliceIndex":  0,
+                                  "carryFeesUSDC":  "0",
+                                  "delayDebt":  false,
+                                  "carryRentUSDC":  "0",
+                                  "cooldownLeft":  0,
+                                  "firstProbeFeeUSDC":  "0",
+                                  "anchorFeeUSDC":  "0.001000",
+                                  "releasedUSDC":  "0",
+                                  "refundedUSDC":  "0",
+                                  "feeSpentUSDC":  "0",
+                                  "probeAttemptSliceIndex":  -1,
+                                  "probeAttemptCount":  0,
+                                  "probeNextAttemptAtMs":  0,
+                                  "probePaidFeeSliceIndex":  -1,
+                                  "probePaidFeeUSDC":  "0.000000",
+                                  "nextDueAtMs":  1769100191378
+                              },
+                   "status":  "ACTIVE",
+                   "traces":  [
+                                  {
+                                      "traceId":  "t_87c0f8b5-f958-421b-847f-6de54c87caa9",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "input":  {
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "durationDays":  30,
+                                                                 "budgetUSDC":  0.3,
+                                                                 "topK":  3,
+                                                                 "strictBudget":  true
+                                                             },
+                                                   "topK":  3,
+                                                   "filteredOut":  [
+
+                                                                   ],
+                                                   "candidates":  [
+
+                                                                  ],
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DISCOVERY_CANDIDATES",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_35f509e1-0ad2-40ec-a955-85b86787f6c7",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "fallbackUsed":  true,
+                                                   "picked":  {
+                                                                  "targetId":  "target_demo_sg_1769100176372",
+                                                                  "price":  "0.30",
+                                                                  "supplier":  "DEMO_FALLBACK",
+                                                                  "sku":  "seat-demo",
+                                                                  "region":  "sg",
+                                                                  "note":  "fallback quote for demo when no candidates found"
+                                                              },
+                                                   "validator":  {
+                                                                     "ok":  true,
+                                                                     "issues":  [
+
+                                                                                ]
+                                                                 },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DECISION_PICK",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_2f39009a-6090-4125-a5e3-7ce61b404fcd",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "quote":  {
+                                                                 "targetId":  "target_demo_sg_1769100176372",
+                                                                 "price":  "0.30",
+                                                                 "supplier":  "DEMO_FALLBACK",
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "note":  "fallback quote for demo when no candidates found"
+                                                             },
+                                                   "natural_text":  "demo create intent",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DISCOVERY",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_239d633c-6707-4ec0-a18c-976aa4bb592b",
+                                      "ts":  1769100176379,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "reason":  "DEMO_FORCE_ACTIVE",
+                                                   "demo":  true,
+                                                   "agentNoFunds":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "POE_VERIFIED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_da3865d8-3dfb-4180-bec6-9408e7862cb2",
+                                      "ts":  1769100176380,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                                   "contractDays":  30,
+                                                   "totalRentUSDC":  "0.30",
+                                                   "startAtMs":  1769100176378,
+                                                   "demo":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "INTENT_ACTIVATED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_9dd8cb63-81a2-4257-8892-a04767cd4e45",
+                                      "ts":  1769100190885,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sliceIndex":  0,
+                                                   "sliceDays":  3,
+                                                   "kind":  "FIRST_3D",
+                                                   "idempotencyKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "SLICE_OPEN",
+                                      "amount":  "0.030000",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_2fcae23b-e00d-4fb1-8372-21815942e68b",
+                                      "ts":  1769100190888,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                                   "targetId":  "target_demo_sg_1769100176372",
+                                                   "sliceIndex":  0,
+                                                   "actionKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "price":  "0.02",
+                                                   "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                   "domain":  "verifier-gateway",
+                                                   "message":  "Payment Required",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "POE_PROBE",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  }
+                              ],
+                   "evidence":  [
+
+                                ]
+               }
+}

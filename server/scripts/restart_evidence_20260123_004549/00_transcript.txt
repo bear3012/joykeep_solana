@@ -1,0 +1,97 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260123004549
+用户名: LAPTOP-4RVPBBP3\amina
+RunAs 用户: LAPTOP-4RVPBBP3\amina
+配置名称: 
+计算机: LAPTOP-4RVPBBP3 (Microsoft Windows NT 10.0.22631.0)
+主机应用程序: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -Command Import-Module 'c:\Users\amina\.vscode\extensions\ms-vscode.powershell-2025.4.0\modules\PowerShellEditorServices\PowerShellEditorServices.psd1'; Start-EditorServices -HostName 'Visual Studio Code Host' -HostProfileId 'Microsoft.VSCode' -HostVersion '2025.4.0' -BundledModulesPath 'c:\Users\amina\.vscode\extensions\ms-vscode.powershell-2025.4.0\modules' -EnableConsoleRepl -StartupBanner "PowerShell Extension v2025.4.0
+Copyright (c) Microsoft Corporation.
+
+https://aka.ms/vscode-powershell
+Type 'help' to get help.
+" -LogLevel 'Warning' -LogPath 'c:\Users\amina\AppData\Roaming\Code\logs\20260119T092558\window1\exthost\ms-vscode.powershell' -SessionDetailsPath 'c:\Users\amina\AppData\Roaming\Code\User\globalStorage\ms-vscode.powershell\sessions\PSES-VSCode-8304-178107.json' -FeatureFlags @() 
+进程 ID: 36032
+PSVersion: 5.1.22621.5624
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.5624
+BuildVersion: 10.0.22621.5624
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Waiting for first SLICE_PAYOUT (timeout 60s) ...
+Found SLICE_PAYOUT at sliceIndex=7
+
+==================== MANUAL STEP ====================
+Now RESTART your server process.
+When the server is back up and /api/demo/bundle responds, press ENTER here.
+=====================================================
+
+Monitoring after restart for duplicates on sliceIndex=7 ...
+poll #1: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #2: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #3: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #4: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #5: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #6: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #7: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #8: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #9: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #10: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #11: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #12: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #13: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #14: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #15: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #16: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #17: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #18: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #19: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #20: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #21: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #22: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #23: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #24: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #25: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #26: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #27: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #28: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #29: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #30: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #31: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #32: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #33: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #34: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #35: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #36: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #37: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #38: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #39: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #40: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #41: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #42: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #43: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #44: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #45: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #46: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #47: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #48: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #49: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #50: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #51: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #52: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #53: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #54: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #55: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #56: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #57: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #58: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #59: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+poll #60: PROBE_RESULT=1 SLICE_PAYOUT=1 status=FINISHED slice=8
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20260123004629
+**********************

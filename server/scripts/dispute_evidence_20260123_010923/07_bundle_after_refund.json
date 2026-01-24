@@ -1,0 +1,244 @@
+﻿{
+    "ok":  true,
+    "bundle":  {
+                   "intent":  {
+                                  "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                  "sku":  "seat-demo",
+                                  "region":  "sg",
+                                  "priceLimit":  "0.30",
+                                  "createdAt":  1769101763316,
+                                  "status":  "REVOKED",
+                                  "id":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                  "budget":  "0.30",
+                                  "durationDays":  30,
+                                  "contractDays":  30,
+                                  "totalRentUSDC":  "0.30",
+                                  "targetId":  "target_demo_sg_1769101763315",
+                                  "price":  "0.30",
+                                  "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                  "startAtMs":  1769101763323,
+                                  "sellerEvidenceUntilMs":  1769101823336,
+                                  "sellerCounterEvidenceOk":  false,
+                                  "disputeReason":  "judge-test: open",
+                                  "pausedAtMs":  1769101763336,
+                                  "disputeResolvedAtMs":  1769101763858,
+                                  "disputeCloseReason":  "judge-test: refund",
+                                  "refundedUSDC":  "0.300000",
+                                  "refund":  {
+                                                 "status":  "EXECUTED",
+                                                 "receiptId":  "refund_receipt:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                 "idempotencyKey":  "refund:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                 "amountUSDC":  0.3,
+                                                 "reason":  "judge-test: refund"
+                                             }
+                              },
+                   "status":  "REVOKED",
+                   "traces":  [
+                                  {
+                                      "traceId":  "t_8c4ec0c6-165a-44fc-bf9d-c2d75c2c926b",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "input":  {
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "durationDays":  30,
+                                                                 "budgetUSDC":  0.3,
+                                                                 "topK":  3,
+                                                                 "strictBudget":  true
+                                                             },
+                                                   "topK":  3,
+                                                   "filteredOut":  [
+
+                                                                   ],
+                                                   "candidates":  [
+
+                                                                  ],
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DISCOVERY_CANDIDATES",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_49ac2e29-6b08-4e2e-87d4-583fafa32ef0",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "fallbackUsed":  true,
+                                                   "picked":  {
+                                                                  "targetId":  "target_demo_sg_1769101763315",
+                                                                  "price":  "0.30",
+                                                                  "supplier":  "DEMO_FALLBACK",
+                                                                  "sku":  "seat-demo",
+                                                                  "region":  "sg",
+                                                                  "note":  "fallback quote for demo when no candidates found"
+                                                              },
+                                                   "validator":  {
+                                                                     "ok":  true,
+                                                                     "issues":  [
+
+                                                                                ]
+                                                                 },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DECISION_PICK",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_7d1aec74-d940-4483-865a-3b4337785621",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "quote":  {
+                                                                 "targetId":  "target_demo_sg_1769101763315",
+                                                                 "price":  "0.30",
+                                                                 "supplier":  "DEMO_FALLBACK",
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "note":  "fallback quote for demo when no candidates found"
+                                                             },
+                                                   "natural_text":  "demo create intent",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DISCOVERY",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_e47460ff-cbe7-42fd-9d01-8daaecfc8706",
+                                      "ts":  1769101763323,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "reason":  "DEMO_FORCE_ACTIVE",
+                                                   "demo":  true,
+                                                   "agentNoFunds":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "POE_VERIFIED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_a6d258e2-3cad-4bff-8454-eb0c7183a755",
+                                      "ts":  1769101763323,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                                   "contractDays":  30,
+                                                   "totalRentUSDC":  "0.30",
+                                                   "startAtMs":  1769101763323,
+                                                   "demo":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "INTENT_ACTIVATED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_89eaa72a-0af8-4aa7-a737-0c4dfb0cc743",
+                                      "ts":  1769101763337,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "reason":  "judge-test: open",
+                                                   "nowMs":  1769101763336,
+                                                   "sellerEvidenceUntilMs":  1769101823336,
+                                                   "windowMs":  60000,
+                                                   "note":  "Paused by /api/dispute/open (manual control).",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "PAUSE_SETTLEMENT",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_e651a011-b978-498a-be17-52d6f1c2afc4",
+                                      "ts":  1769101763859,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "action":  "REFUND",
+                                                   "reason":  "judge-test: refund",
+                                                   "note":  "test3",
+                                                   "nowMs":  1769101763858,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DISPUTE_CLOSED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_6af7db5a-5a6f-440c-a171-aa296cc05d4b",
+                                      "ts":  1769101763860,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "amountUSDC":  "0.300000",
+                                                   "receiptId":  "refund_receipt:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                   "idempotencyKey":  "refund:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                   "reason":  "judge-test: refund",
+                                                   "feeSpentUSDC":  "0.000000",
+                                                   "releasedUSDC":  "0.000000",
+                                                   "refundedUSDC":  "0.000000",
+                                                   "by":  "API",
+                                                   "note":  "test3",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  "",
+                                                   "proof":  {
+                                                                 "receiptId":  "refund_receipt:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                                 "amountUSDC":  "0.300000",
+                                                                 "reason":  "judge-test: refund"
+                                                             }
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "REFUND_REMAINING",
+                                      "amount":  "0.300000",
+                                      "audit":  null,
+                                      "proof":  {
+                                                    "receiptId":  "refund_receipt:i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                                    "amountUSDC":  "0.300000",
+                                                    "reason":  "judge-test: refund"
+                                                }
+                                  }
+                              ],
+                   "evidence":  [
+
+                                ]
+               }
+}

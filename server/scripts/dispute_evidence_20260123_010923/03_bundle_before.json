@@ -1,0 +1,155 @@
+﻿{
+    "ok":  true,
+    "bundle":  {
+                   "intent":  {
+                                  "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                  "sku":  "seat-demo",
+                                  "region":  "sg",
+                                  "priceLimit":  "0.30",
+                                  "createdAt":  1769101763316,
+                                  "status":  "ACTIVE",
+                                  "id":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                  "budget":  "0.30",
+                                  "durationDays":  30,
+                                  "contractDays":  30,
+                                  "totalRentUSDC":  "0.30",
+                                  "targetId":  "target_demo_sg_1769101763315",
+                                  "price":  "0.30",
+                                  "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                  "startAtMs":  1769101763323
+                              },
+                   "status":  "ACTIVE",
+                   "traces":  [
+                                  {
+                                      "traceId":  "t_8c4ec0c6-165a-44fc-bf9d-c2d75c2c926b",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "input":  {
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "durationDays":  30,
+                                                                 "budgetUSDC":  0.3,
+                                                                 "topK":  3,
+                                                                 "strictBudget":  true
+                                                             },
+                                                   "topK":  3,
+                                                   "filteredOut":  [
+
+                                                                   ],
+                                                   "candidates":  [
+
+                                                                  ],
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DISCOVERY_CANDIDATES",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_49ac2e29-6b08-4e2e-87d4-583fafa32ef0",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "fallbackUsed":  true,
+                                                   "picked":  {
+                                                                  "targetId":  "target_demo_sg_1769101763315",
+                                                                  "price":  "0.30",
+                                                                  "supplier":  "DEMO_FALLBACK",
+                                                                  "sku":  "seat-demo",
+                                                                  "region":  "sg",
+                                                                  "note":  "fallback quote for demo when no candidates found"
+                                                              },
+                                                   "validator":  {
+                                                                     "ok":  true,
+                                                                     "issues":  [
+
+                                                                                ]
+                                                                 },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DECISION_PICK",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_7d1aec74-d940-4483-865a-3b4337785621",
+                                      "ts":  1769101763317,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "quote":  {
+                                                                 "targetId":  "target_demo_sg_1769101763315",
+                                                                 "price":  "0.30",
+                                                                 "supplier":  "DEMO_FALLBACK",
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "note":  "fallback quote for demo when no candidates found"
+                                                             },
+                                                   "natural_text":  "demo create intent",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "DISCOVERY",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_e47460ff-cbe7-42fd-9d01-8daaecfc8706",
+                                      "ts":  1769101763323,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "reason":  "DEMO_FORCE_ACTIVE",
+                                                   "demo":  true,
+                                                   "agentNoFunds":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "POE_VERIFIED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_a6d258e2-3cad-4bff-8454-eb0c7183a755",
+                                      "ts":  1769101763323,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                                   "contractDays":  30,
+                                                   "totalRentUSDC":  "0.30",
+                                                   "startAtMs":  1769101763323,
+                                                   "demo":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af",
+                                      "targetId":  "target_demo_sg_1769101763315",
+                                      "type":  "INTENT_ACTIVATED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  }
+                              ],
+                   "evidence":  [
+
+                                ]
+               }
+}

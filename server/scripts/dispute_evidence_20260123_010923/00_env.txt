@@ -1,0 +1,2 @@
+﻿BASE=http://localhost:3000
+intentId=i_504947b8-f4c0-4bfc-bef4-ef0bf0cde4af

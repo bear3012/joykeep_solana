@@ -1,0 +1,433 @@
+﻿{
+    "ok":  true,
+    "bundle":  {
+                   "intent":  {
+                                  "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                  "sku":  "seat-demo",
+                                  "region":  "sg",
+                                  "priceLimit":  "0.30",
+                                  "createdAt":  1769100176372,
+                                  "status":  "ACTIVE",
+                                  "id":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                  "budget":  "0.30",
+                                  "durationDays":  30,
+                                  "contractDays":  30,
+                                  "totalRentUSDC":  "0.30",
+                                  "targetId":  "target_demo_sg_1769100176372",
+                                  "price":  "0.30",
+                                  "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                  "startAtMs":  1769100176378,
+                                  "slicePlan":  [
+                                                    {
+                                                        "days":  3,
+                                                        "kind":  "FIRST_3D"
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "EARLY_4D",
+                                                        "midIndex":  0
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  1
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  2
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  3
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "MID_4D",
+                                                        "midIndex":  4
+                                                    },
+                                                    {
+                                                        "days":  4,
+                                                        "kind":  "LATE_4D",
+                                                        "midIndex":  5
+                                                    },
+                                                    {
+                                                        "days":  3,
+                                                        "kind":  "LAST_3D"
+                                                    }
+                                                ],
+                                  "sliceIndex":  0,
+                                  "carryFeesUSDC":  "0",
+                                  "delayDebt":  false,
+                                  "carryRentUSDC":  "0",
+                                  "cooldownLeft":  0,
+                                  "firstProbeFeeUSDC":  "0.020000",
+                                  "anchorFeeUSDC":  "0.001000",
+                                  "releasedUSDC":  "0",
+                                  "refundedUSDC":  "0",
+                                  "feeSpentUSDC":  "0.021000",
+                                  "probeAttemptSliceIndex":  0,
+                                  "probeAttemptCount":  1,
+                                  "probeNextAttemptAtMs":  0,
+                                  "probePaidFeeSliceIndex":  0,
+                                  "probePaidFeeUSDC":  "0.020000",
+                                  "nextDueAtMs":  1769100191378
+                              },
+                   "status":  "ACTIVE",
+                   "traces":  [
+                                  {
+                                      "traceId":  "t_87c0f8b5-f958-421b-847f-6de54c87caa9",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "input":  {
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "durationDays":  30,
+                                                                 "budgetUSDC":  0.3,
+                                                                 "topK":  3,
+                                                                 "strictBudget":  true
+                                                             },
+                                                   "topK":  3,
+                                                   "filteredOut":  [
+
+                                                                   ],
+                                                   "candidates":  [
+
+                                                                  ],
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DISCOVERY_CANDIDATES",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_35f509e1-0ad2-40ec-a955-85b86787f6c7",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "fallbackUsed":  true,
+                                                   "picked":  {
+                                                                  "targetId":  "target_demo_sg_1769100176372",
+                                                                  "price":  "0.30",
+                                                                  "supplier":  "DEMO_FALLBACK",
+                                                                  "sku":  "seat-demo",
+                                                                  "region":  "sg",
+                                                                  "note":  "fallback quote for demo when no candidates found"
+                                                              },
+                                                   "validator":  {
+                                                                     "ok":  true,
+                                                                     "issues":  [
+
+                                                                                ]
+                                                                 },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DECISION_PICK",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_2f39009a-6090-4125-a5e3-7ce61b404fcd",
+                                      "ts":  1769100176373,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "quote":  {
+                                                                 "targetId":  "target_demo_sg_1769100176372",
+                                                                 "price":  "0.30",
+                                                                 "supplier":  "DEMO_FALLBACK",
+                                                                 "sku":  "seat-demo",
+                                                                 "region":  "sg",
+                                                                 "note":  "fallback quote for demo when no candidates found"
+                                                             },
+                                                   "natural_text":  "demo create intent",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "DISCOVERY",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_239d633c-6707-4ec0-a18c-976aa4bb592b",
+                                      "ts":  1769100176379,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "reason":  "DEMO_FORCE_ACTIVE",
+                                                   "demo":  true,
+                                                   "agentNoFunds":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "POE_VERIFIED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_da3865d8-3dfb-4180-bec6-9408e7862cb2",
+                                      "ts":  1769100176380,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sellerAddress":  "0xbeb29bb710a7093b49b6957e70afcfa196bbedec",
+                                                   "contractDays":  30,
+                                                   "totalRentUSDC":  "0.30",
+                                                   "startAtMs":  1769100176378,
+                                                   "demo":  true,
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "INTENT_ACTIVATED",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_9dd8cb63-81a2-4257-8892-a04767cd4e45",
+                                      "ts":  1769100190885,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sliceIndex":  0,
+                                                   "sliceDays":  3,
+                                                   "kind":  "FIRST_3D",
+                                                   "idempotencyKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "SLICE_OPEN",
+                                      "amount":  "0.030000",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_2fcae23b-e00d-4fb1-8372-21815942e68b",
+                                      "ts":  1769100190888,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                                   "targetId":  "target_demo_sg_1769100176372",
+                                                   "sliceIndex":  0,
+                                                   "actionKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "price":  "0.02",
+                                                   "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                   "domain":  "verifier-gateway",
+                                                   "message":  "Payment Required",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "POE_PROBE",
+                                      "amount":  "0.00",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_257911ed-dddf-4501-870b-5b02b3716deb",
+                                      "ts":  1769100194114,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                      "meta":  {
+                                                   "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                                   "targetId":  "target_demo_sg_1769100176372",
+                                                   "sliceIndex":  0,
+                                                   "actionKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "domain":  "verifier-gateway",
+                                                   "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                   "paymentProof":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                   "bucket":  "API_WALLET",
+                                                   "explorerUrl":  "https://testnet.arcscan.app/tx/0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                   "circleId":  "a405498f-0d5c-5646-8fb7-3c832efdd53e",
+                                                   "refId":  "X402:slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0:ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                   "gasFeeUSDC":  0,
+                                                   "txHash":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                   "blockchain":  "ARC-TESTNET"
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "X402_PAID",
+                                      "amount":  "0.02",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_3f1e9946-754a-4ac4-bf1e-8305268defef",
+                                      "ts":  1769100194118,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sliceIndex":  0,
+                                                   "sliceDays":  3,
+                                                   "attemptNo":  1,
+                                                   "statusText":  "ACTIVE",
+                                                   "probeOk":  true,
+                                                   "httpStatus":  200,
+                                                   "state":  "ACTIVE",
+                                                   "x402Still402":  false,
+                                                   "x402Reused":  false,
+                                                   "quotedProbeFeeUSDC":  "0.020000",
+                                                   "paidProbeFeeUSDC":  "0.020000",
+                                                   "delayDebt":  false,
+                                                   "firstProbeFee":  "0.020000",
+                                                   "cap":  "0.026000",
+                                                   "anchorFee":  "0.001000",
+                                                   "spikeTh":  "0.027300",
+                                                   "estFee":  "0.021000",
+                                                   "capIgnored":  false,
+                                                   "idempotencyKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "raw":  {
+                                                               "ok":  true,
+                                                               "status":  200,
+                                                               "state":  "ACTIVE",
+                                                               "paidUSDC":  0.02,
+                                                               "x402Refs":  [
+                                                                                {
+                                                                                    "domain":  "verifier-gateway",
+                                                                                    "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                                                    "paymentProof":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "txHash":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "explorerUrl":  "https://testnet.arcscan.app/tx/0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "reused":  false,
+                                                                                    "still402":  false,
+                                                                                    "actionKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0"
+                                                                                }
+                                                                            ],
+                                                               "raw":  {
+                                                                           "httpStatus":  200,
+                                                                           "httpOk":  true,
+                                                                           "data":  {
+                                                                                        "ok":  true,
+                                                                                        "state":  "ACTIVE",
+                                                                                        "entitlementCheckHash":  "1e9da1672697363f70c4d5d91aaaece6ded01259ffa945f1ba7292dd0c733a9e",
+                                                                                        "signature":  "3fee79716d1acb0c9d6760d6f95838237ca48d5852fa2a23cea1ad884eea7dd3",
+                                                                                        "domain":  "verifier-gateway",
+                                                                                        "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                                                        "meta":  {
+                                                                                                     "paymentProof":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884"
+                                                                                                 }
+                                                                                    }
+                                                                       }
+                                                           },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "PROBE_ATTEMPT",
+                                      "amount":  "0.020000",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_d4f83c96-d23f-4917-87ac-ac755fd98c5a",
+                                      "ts":  1769100194119,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sliceIndex":  0,
+                                                   "sliceDays":  3,
+                                                   "probeOk":  true,
+                                                   "statusText":  "ACTIVE",
+                                                   "quotedProbeFeeUSDC":  "0.020000",
+                                                   "paidProbeFeeUSDC":  "0.020000",
+                                                   "delayDebt":  false,
+                                                   "firstProbeFee":  "0.020000",
+                                                   "cap":  "0.026000",
+                                                   "anchorFee":  "0.001000",
+                                                   "spikeTh":  "0.027300",
+                                                   "estFee":  "0.021000",
+                                                   "capIgnored":  false,
+                                                   "idempotencyKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "raw":  {
+                                                               "ok":  true,
+                                                               "status":  200,
+                                                               "state":  "ACTIVE",
+                                                               "paidUSDC":  0.02,
+                                                               "x402Refs":  [
+                                                                                {
+                                                                                    "domain":  "verifier-gateway",
+                                                                                    "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                                                    "paymentProof":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "txHash":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "explorerUrl":  "https://testnet.arcscan.app/tx/0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884",
+                                                                                    "reused":  false,
+                                                                                    "still402":  false,
+                                                                                    "actionKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0"
+                                                                                }
+                                                                            ],
+                                                               "raw":  {
+                                                                           "httpStatus":  200,
+                                                                           "httpOk":  true,
+                                                                           "data":  {
+                                                                                        "ok":  true,
+                                                                                        "state":  "ACTIVE",
+                                                                                        "entitlementCheckHash":  "1e9da1672697363f70c4d5d91aaaece6ded01259ffa945f1ba7292dd0c733a9e",
+                                                                                        "signature":  "3fee79716d1acb0c9d6760d6f95838237ca48d5852fa2a23cea1ad884eea7dd3",
+                                                                                        "domain":  "verifier-gateway",
+                                                                                        "challengeId":  "ch_5dcdd611-a655-436c-bddf-a856c37adf9d",
+                                                                                        "meta":  {
+                                                                                                     "paymentProof":  "0x453f74aabb1ad6180ffd9d68f072c9eee0af32a5b2fd8400b25a3a25ad048884"
+                                                                                                 }
+                                                                                    }
+                                                                       }
+                                                           },
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "PROBE_RESULT",
+                                      "amount":  "0.020000",
+                                      "audit":  null,
+                                      "proof":  null
+                                  },
+                                  {
+                                      "traceId":  "t_de29120d-5ca9-4f44-9653-b8e4fa780556",
+                                      "ts":  1769100194119,
+                                      "status":  "TRACE_CONFIRMED",
+                                      "txHash":  "",
+                                      "meta":  {
+                                                   "sliceIndex":  0,
+                                                   "baseline":  "FIXED",
+                                                   "idempotencyKey":  "slice:i_bd19e6ed-c493-4742-a73c-0c8c7870c91c:0",
+                                                   "txHash":  "",
+                                                   "explorerUrl":  ""
+                                               },
+                                      "intentId":  "i_bd19e6ed-c493-4742-a73c-0c8c7870c91c",
+                                      "targetId":  "target_demo_sg_1769100176372",
+                                      "type":  "GAS_WATCH",
+                                      "amount":  "0.001000",
+                                      "audit":  null,
+                                      "proof":  null
+                                  }
+                              ],
+                   "evidence":  [
+
+                                ]
+               }
+}
