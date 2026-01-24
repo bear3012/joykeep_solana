@@ -132,6 +132,22 @@ JoyKeep flips the risk: funds can be committed upfront (liquidity proof), but **
 
 ---
 
+## Vision: Becoming the “Visa” of the Agentic Economy (Grand Vision)
+
+While JoyKeep starts as a payment protocol, our ultimate goal is to become the foundational **trust layer** for the entire Web3 and Agentic ecosystem — the **“certainty rails”** for an AI‑driven future.
+
+- **Bridging the Web2–Web3 Gap:** We recognize that **“transaction anxiety”** is one of the biggest barriers to Web3 mass adoption. JoyKeep removes this by providing a familiar, secure experience where users don’t need to be security experts to transact.
+- **Agent‑Led Risk Orchestration:** In our ecosystem, the user doesn’t audit the contract — **the Agent (Joy) + protocol orchestrate risk**. By shifting from *long‑term uncertainty* to *3‑day certainty*, we can mitigate most potential capital loss automatically via short settlement slices.
+- **Trust Infrastructure:** Just as Visa enabled global e‑commerce, JoyKeep enables **Agentic Commerce**. We solve the trust problem at the protocol level so the next billion users (and their agents) can enter Web3 with confidence.
+
+## 🚀 Post‑Hackathon Roadmap (Response to Mentor Feedback)
+
+- **Technical Depth (Ken Huang):** Integrate **predictive analytics** to detect early risk signals, and a decentralized **reputation system** that rewards compliant merchants with **faster settlement cycles**.
+- **Business Impact (Nandita Krishnan):** Our value lies in **scalability**. By reducing the cost of trust toward near‑zero, we unlock a market where agents can transact autonomously and safely.
+- **The Joy Interface:** The **Joy Slime** remains our graphical soul — a UI state machine that makes cold smart‑contract states (**Hunting / Captured / Settled**) transparent and human‑readable.
+
+---
+
 ## What the MVP actually is (truthful)
 
 This repo contains:
@@ -280,14 +296,14 @@ To convince judges “this is real”:
 
 ## APIs used in this repo (current)
 
-### Chat endpoint
+### Chat endpoint (product entry)
 - `POST /api/chat`  
   Body: `{ message, intentId? }`  
   Creates or updates an intent, returns `{ reply, bundle }`.
 
 > In the demo script, steps 1/2/3/4/6 can be triggered purely via Chat messages.
 
-### Demo endpoints
+### Demo endpoints (no LLM; for debugging)
 - `POST /api/demo/create_intent`  
   Body: `{ sku, region, budget, durationDays, sellerAddress?, totalRentUSDC? }`
 - `POST /api/demo/activate`  
@@ -296,14 +312,14 @@ To convince judges “this is real”:
   Body: `{ intentId }`
 - `GET /api/demo/intents?status=ACTIVE|DRAFT|PAUSED_DISPUTE|REVOKED`
 
-### Evidence endpoints
+### Evidence endpoints (multi‑modal dispute proof)
 - `POST /api/evidence/submit`  
   Body supports: `{ intentId, kind?, mime?, filename?, dataBase64?, text?, url?, note?, actor?, analyze?, markCounterEvidenceOk? }`  
   Returns `{ evidence, analysis?, bundle }`
 - `GET /api/evidence/list?intentId=...`
 - Evidence files are served at: `GET /evidence/<filename>` (static)
 
-### Dispute endpoints 
+### Dispute endpoints (manual control; README-aligned)
 - `POST /api/dispute/open`  
   Body: `{ intentId, reason?, windowMs? }`  
   → sets `PAUSED_DISPUTE`, records `PAUSE_SETTLEMENT`, sets `sellerEvidenceUntilMs`
@@ -324,7 +340,7 @@ To convince judges “this is real”:
 
 ---
 
-## Traces 
+## Traces (canonical / judge-friendly)
 
 Core events you should rely on:
 
