@@ -1,5 +1,5 @@
 # JoyKeep (Hackathon Demo)
-
+"Our business value isn't just transaction fees—it's unlocking the Web2-to-Web3 trust gap."
 > ✅ **Live Demo:** https://lablabzip--destinybear3012.replit.app  
 > ✅ **Health Check:** https://lablabzip--destinybear3012.replit.app/health  
 > ✅ **UI Entry:** https://lablabzip--destinybear3012.replit.app/ (redirects to `/test.html`)
