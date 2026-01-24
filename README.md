@@ -10,6 +10,9 @@
 3. (Optional) Run an intent → observe settlement/dispute flow in the timeline
 # JoyKeep — Bidirectional Proof Settlement for Long‑Term Seats & APIs (Hackathon MVP)
 
+🏆 Hackathon Recognition & Mentor EndorsementsDespite the time constraints of the hackathon, JoyKeep has been recognized by multiple industry mentors for its innovative architecture and execution.
+📊 Mentor Scorecard SummaryDimensionAverage ScoreMentor SentimentOriginality4 / 5"Highly innovative approach to Agentic Commerce".Technical Execution4 / 5"Well executed in general with a solid protocol logic".Presentation & UI4 / 5"The Joy Slime state machine effectively visualizes complex logic".
+
 > **One‑liner:** JoyKeep is a **USDC-native settlement protocol** (Circle wallets + x402-style probes) that turns **long-term subscriptions** (30‑day multiples + common terms like 1Q/6M/1Y) into **verifiable settlement slices**.  
 > It shrinks dispute windows from **months** to **days** by releasing funds **only after proof signals** in each slice.
 
