@@ -35,6 +35,20 @@ JoyKeep reduces the cost of trust to near-zero and makes Web3 payments feel safe
 
 ---
 
+## 💰 Monetization: Free Protocol, Paid Distribution Layer
+
+JoyKeep does **not charge protocol fees** in the early stage — adoption matters more than rent extraction.
+We grow the ecosystem by shipping two SDKs:
+
+- **Green SDK (Free / Neutral):** a lightweight integration for merchants & agents to adopt JoyKeep’s settlement + verification rails with zero cost.
+- **Visual SDK (Ad-supported UI):** an optional, high-conversion UX layer (Joy Slime dashboard + dispute evidence UI + settlement timeline).  
+  Monetization happens via **contextual sponsorship / promoted merchants / verified provider highlights** inside the UI, not by taxing transactions.
+
+This mirrors the “free rails → monetized distribution” pattern:
+**open protocol for everyone**, and **paid visibility + tooling** for businesses that want growth and trust badges.
+
+---
+
 ## 🚀 Post-Hackathon Roadmap (Direct Response to Mentor Feedback)
 
 1) **Reputation Layer (Merchant Credit System)**  
