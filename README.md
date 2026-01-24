@@ -9,26 +9,43 @@
 2. Open **/health** → returns `{"ok": true, ...}`
 3. (Optional) Run an intent → observe settlement/dispute flow in the timeline
 
-🏆 Hackathon Recognition & Mentor EndorsementsDespite the time constraints of the hackathon, JoyKeep has been recognized by multiple industry mentors for its innovative architecture and execution.
-📊 Mentor Scorecard SummaryDimensionAverage ScoreMentor SentimentOriginality4 / 5"Highly innovative approach to Agentic Commerce".Technical Execution4 / 5"Well executed in general with a solid protocol logic".Presentation & UI4 / 5"The Joy Slime state machine effectively visualizes complex logic".
+## 🏆 Hackathon Recognition & Mentor Feedback (4/5 Avg)
 
-🌐 The Commercial Thesis: Unlocking the Trillion-Dollar Web2 Market
-Most Web2 users and businesses are terrified of Web3 because of "Service Uncertainty"—once you send crypto, there is no "Chargeback" if the service fails.
+Despite hackathon time constraints, mentors consistently scored JoyKeep **4/5** across originality, execution, and UI clarity.
 
-JoyKeep is the bridge that solves this:
+**Mentor highlights**
+- **Originality (4/5):** “Highly innovative approach to Agentic Commerce.”
+- **Technical Execution (4/5):** “Well executed with solid protocol logic.”
+> Key feedback: strengthen business impact + deepen risk signals (addressed in roadmap below).
+---
+## 🌐 Commercial Thesis: Chargeback-like Certainty for Crypto Services
 
-From "Long-Term Risk" to "3-Day Certainty": Instead of paying upfront for a 30-day service and praying the provider doesn't "rug," JoyKeep locks the budget and releases it in 3-day slices only after service is verified.
+**Problem (Web2 → Web3 adoption barrier):**  
+For digital services, users fear “service uncertainty” — once crypto is sent, there is no familiar *chargeback* when delivery fails.
 
-The "Visa" Paradigm: Just as Visa enabled global e-commerce by guaranteeing payments, JoyKeep enables Agentic Commerce by guaranteeing service delivery via code.
+**JoyKeep’s wedge (where we start):**  
+High-frequency digital services where agents/users pay for outcomes (SaaS seats, API access, compute, subscriptions, B2B delivery).
 
-Mass Adoption via Joy: We don't ask users to audit smart contracts. Our AI agent, Joy (the Slime), acts as the visual soul of the protocol, translating cold hash values into visible states (Hunting/Captured/Settled), making Web3 safe for non-technical users.
+**Solution (From long-term risk → short-window certainty):**  
+Instead of paying upfront for a 30–90 day service, JoyKeep locks the budget and releases it in **time slices** (default: 3 days) **only after verification**.  
+If risk signals appear, settlement halts automatically (“Stop Without Audit”) and dispute evidence can be collected in a structured, auditable way.
 
-🚀 Post-Hackathon Roadmap (Strategic Evolution)
-Reputation Layer: Moving beyond static fees to a Merchant Credit System. High-trust providers get faster settlement; high-risk ones trigger immediate halts.
+**Why this matters:**  
+JoyKeep reduces the cost of trust to near-zero and makes Web3 payments feel safe for non-technical users — the Joy Slime UI translates cold contract hashes into clear states (Hunting / Captured / Settled).
 
-Predictive Risk Analytics: Implementing AI-driven "Early Warning" signals to stop payments before a service officially fails.
+---
 
-JoyLaw Integration: A decentralized dispute resolution layer to handle complex edge cases where code alone isn't enough.
+## 🚀 Post-Hackathon Roadmap (Direct Response to Mentor Feedback)
+
+1) **Reputation Layer (Merchant Credit System)**  
+   Trusted providers get faster settlement; higher-risk providers trigger stricter verification and faster halts.
+
+2) **Predictive Risk Analytics**  
+   Add early-warning signals to pause funds before service failure becomes irreversible.
+
+3) **JoyLaw Integration (Dispute Layer)**  
+   Extend beyond binary outcomes to handle complex edge cases with evidence-first, auditable verdicts.
+
 
 # JoyKeep — Bidirectional Proof Settlement for Long‑Term Seats & APIs (Hackathon MVP)
 
