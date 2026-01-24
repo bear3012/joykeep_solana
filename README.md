@@ -1,3 +1,13 @@
+# JoyKeep (Hackathon Demo)
+
+> ✅ **Live Demo:** https://lablabzip--destinybear3012.replit.app  
+> ✅ **Health Check:** https://lablabzip--destinybear3012.replit.app/health  
+> ✅ **UI Entry:** https://lablabzip--destinybear3012.replit.app/ (redirects to `/test.html`)
+
+**Quick judge checklist (30s):**
+1. Open **Live Demo** → UI loads
+2. Open **/health** → returns `{"ok": true, ...}`
+3. (Optional) Run an intent → observe settlement/dispute flow in the timeline
 # JoyKeep — Bidirectional Proof Settlement for Long‑Term Seats & APIs (Hackathon MVP)
 
 > **One‑liner:** JoyKeep is a **USDC-native settlement protocol** (Circle wallets + x402-style probes) that turns **long-term subscriptions** (30‑day multiples + common terms like 1Q/6M/1Y) into **verifiable settlement slices**.  
