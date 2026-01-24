@@ -23,6 +23,13 @@ The "Visa" Paradigm: Just as Visa enabled global e-commerce by guaranteeing paym
 
 Mass Adoption via Joy: We don't ask users to audit smart contracts. Our AI agent, Joy (the Slime), acts as the visual soul of the protocol, translating cold hash values into visible states (Hunting/Captured/Settled), making Web3 safe for non-technical users.
 
+🚀 Post-Hackathon Roadmap (Strategic Evolution)
+Reputation Layer: Moving beyond static fees to a Merchant Credit System. High-trust providers get faster settlement; high-risk ones trigger immediate halts.
+
+Predictive Risk Analytics: Implementing AI-driven "Early Warning" signals to stop payments before a service officially fails.
+
+JoyLaw Integration: A decentralized dispute resolution layer to handle complex edge cases where code alone isn't enough.
+
 # JoyKeep — Bidirectional Proof Settlement for Long‑Term Seats & APIs (Hackathon MVP)
 
 > **One‑liner:** JoyKeep is a **USDC-native settlement protocol** (Circle wallets + x402-style probes) that turns **long-term subscriptions** (30‑day multiples + common terms like 1Q/6M/1Y) into **verifiable settlement slices**.  
