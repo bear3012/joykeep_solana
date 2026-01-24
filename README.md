@@ -4,13 +4,25 @@
 > ✅ **Health Check:** https://lablabzip--destinybear3012.replit.app/health  
 > ✅ **UI Entry:** https://lablabzip--destinybear3012.replit.app/ (redirects to `/test.html`)
 
-🏆 Hackathon Recognition & Mentor EndorsementsDespite the time constraints of the hackathon, JoyKeep has been recognized by multiple industry mentors for its innovative architecture and execution.
-📊 Mentor Scorecard SummaryDimensionAverage ScoreMentor SentimentOriginality4 / 5"Highly innovative approach to Agentic Commerce".Technical Execution4 / 5"Well executed in general with a solid protocol logic".Presentation & UI4 / 5"The Joy Slime state machine effectively visualizes complex logic".
-
 **Quick judge checklist (30s):**
 1. Open **Live Demo** → UI loads
 2. Open **/health** → returns `{"ok": true, ...}`
 3. (Optional) Run an intent → observe settlement/dispute flow in the timeline
+
+🏆 Hackathon Recognition & Mentor EndorsementsDespite the time constraints of the hackathon, JoyKeep has been recognized by multiple industry mentors for its innovative architecture and execution.
+📊 Mentor Scorecard SummaryDimensionAverage ScoreMentor SentimentOriginality4 / 5"Highly innovative approach to Agentic Commerce".Technical Execution4 / 5"Well executed in general with a solid protocol logic".Presentation & UI4 / 5"The Joy Slime state machine effectively visualizes complex logic".
+
+🌐 The Commercial Thesis: Unlocking the Trillion-Dollar Web2 Market
+Most Web2 users and businesses are terrified of Web3 because of "Service Uncertainty"—once you send crypto, there is no "Chargeback" if the service fails.
+
+JoyKeep is the bridge that solves this:
+
+From "Long-Term Risk" to "3-Day Certainty": Instead of paying upfront for a 30-day service and praying the provider doesn't "rug," JoyKeep locks the budget and releases it in 3-day slices only after service is verified.
+
+The "Visa" Paradigm: Just as Visa enabled global e-commerce by guaranteeing payments, JoyKeep enables Agentic Commerce by guaranteeing service delivery via code.
+
+Mass Adoption via Joy: We don't ask users to audit smart contracts. Our AI agent, Joy (the Slime), acts as the visual soul of the protocol, translating cold hash values into visible states (Hunting/Captured/Settled), making Web3 safe for non-technical users.
+
 # JoyKeep — Bidirectional Proof Settlement for Long‑Term Seats & APIs (Hackathon MVP)
 
 > **One‑liner:** JoyKeep is a **USDC-native settlement protocol** (Circle wallets + x402-style probes) that turns **long-term subscriptions** (30‑day multiples + common terms like 1Q/6M/1Y) into **verifiable settlement slices**.  
