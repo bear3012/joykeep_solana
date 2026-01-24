@@ -1,0 +1,54 @@
+[
+  {
+    "seatId": "seat_01",
+    "targetId": "target_seat_01",
+    "sku": "seat",
+    "supplier": "AWS_Reseller",
+    "region": "SG",
+    "price": 9.00,
+    "uptime": 0.98,
+    "verified": true,
+    "sellerBondDays": 3,
+    "notes": "Fast activation",
+    "tradeCount": 42
+  },
+  {
+    "seatId": "seat_02",
+    "targetId": "target_seat_02",
+    "sku": "seat",
+    "supplier": "GCP_Reseller",
+    "region": "SG",
+    "price": 8.40,
+    "uptime": 0.95,
+    "verified": false,
+    "sellerBondDays": 3,
+    "notes": "Cheaper but lower uptime",
+    "tradeCount": 18
+  },
+  {
+    "seatId": "seat_03",
+    "targetId": "target_seat_03",
+    "sku": "seat",
+    "supplier": "Local_Seller",
+    "region": "SG",
+    "price": 10.50,
+    "uptime": 0.99,
+    "verified": true,
+    "sellerBondDays": 1,
+    "notes": "Highest uptime",
+    "tradeCount": 7
+  },
+  {
+    "seatId": "seat_US_01",
+    "targetId": "target_seat_US_01",
+    "sku": "seat",
+    "supplier": "AWS_Reseller",
+    "region": "US",
+    "price": 7.50,
+    "uptime": 0.97,
+    "verified": true,
+    "sellerBondDays": 3,
+    "notes": "US region (should be filtered out for SG)",
+    "tradeCount": 55
+  }
+]
